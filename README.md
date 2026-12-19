@@ -15,7 +15,7 @@
   
   The program should display the average marks up to two decimal places and the corresponding grade. 
   
-# Date : 
+# Date : 24/10/2026
 # Aim:
  To build a C program that receives inputs for a student’s marks in three subjects, calculates the average, and determines the grade using nested if-else statements with safe floating-point comparisons.
 # Algorithm:
@@ -55,8 +55,10 @@
   Else, print Grade F.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:<img width="697" height="892" alt="Screenshot 2026-12-19 203700" src="https://github.com/user-attachments/assets/a06932ee-699a-4398-bb1a-6a779043a115" />
+
+# Output:<img width="455" height="238" alt="Screenshot 2026-12-19 203708" src="https://github.com/user-attachments/assets/4a740df9-f9c5-4668-826c-e3c2026f16bc" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -64,7 +66,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-2- Module 2 - FoC
 # Ex.No:7
   Develop a C program to display the multiplication table of a given number (15) up to 10.
-# Date : 
+# Date : 24/10/2026
 # Aim:
  To develop a C program that prints the multiplication table of the number 15 up to 10 using a for loop.
 # Algorithm:
@@ -87,8 +89,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6: 
   Stop
 
-# Program:
-# Output:
+# Program:<img width="722" height="476" alt="Screenshot 2026-12-19 203924" src="https://github.com/user-attachments/assets/69426534-c903-423f-81fd-4560f320c155" />
+
+# Output:<img width="407" height="422" alt="Screenshot 2026-12-19 203929" src="https://github.com/user-attachments/assets/7d3322b7-3e8f-4a58-bcb9-b0977781e114" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -96,7 +100,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-2- Module 2 - FoC
 # Ex.No:8
   Develop a C program to check whether a given number is prime or not.
-# Date : 
+# Date : 24/10/2026
 # Aim:
  To develop a C program that determines whether an input number is a prime number using a while loop.
 # Algorithm:
@@ -130,8 +134,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Else, print that the number is not prime.
 ### Step 7:   
   Stop
-# Program:
-# Output:
+# Program:<img width="682" height="866" alt="Screenshot 2026-12-19 204058" src="https://github.com/user-attachments/assets/07fba388-e529-42ed-b768-c4f19140dddf" />
+
+# Output:<img width="321" height="346" alt="Screenshot 2026-12-19 204103" src="https://github.com/user-attachments/assets/b71fc7ae-731c-4954-906a-b564c9dcbd35" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -147,7 +153,7 @@ Thus, the program was implemented and executed successfully, and the required ou
  4   2  
  54321
  ```
-# Date : 
+# Date : 24/10/2026
 # Aim:
  To build a C program that prints the required numeric pattern for a given value of n using nested loops.
 # Algorithm:
@@ -178,8 +184,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Increase i and repeat Step 6.
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:<img width="625" height="925" alt="Screenshot 2026-12-19 204226" src="https://github.com/user-attachments/assets/d92e99b1-c03e-462e-bfd4-c99a5e01e028" />
+
+# Output:<img width="295" height="332" alt="Screenshot 2026-12-19 204231" src="https://github.com/user-attachments/assets/067d9248-ed5e-46d6-b2f8-8291a490c1cf" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -205,6 +213,7 @@ Thus, the program was implemented and executed successfully, and the required ou
  
  1  2  3  4  5  6  7  0  7  6  5  4  3  2  1
 
+# Date : 24/10/2026
 # Aim: 
   To formulate a C program to print a symmetric numeric pattern in which each row contains an increasing sequence of numbers from the row value up to 7, followed by 0 in the center, and then a decreasing sequence of numbers back to the row value.
 # Algorithm:
@@ -232,6 +241,9 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+# Program:<img width="621" height="890" alt="Screenshot 2026-12-19 204434" src="https://github.com/user-attachments/assets/3f85f5b1-5761-4b4c-a185-7985cdaa36f3" />
+# Output:<img width="668" height="611" alt="Screenshot 2026-12-19 204441" src="https://github.com/user-attachments/assets/0672b6c3-cb2f-4791-8891-76fc236182c0" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
